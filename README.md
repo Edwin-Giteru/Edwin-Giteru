@@ -1,5 +1,16 @@
 # 💫 About Me:
-I'm a passionate backend developer with foundations in software engineering principles, database Management,<br>RestFUL APIs which are relevant for building scalable and efficient backend applications.<br><br>I'm currently working on an E-commerce project using Python(FastAPI), SQLAlchemy orm and MYSQL database. </br><br>Comfortable with Nodejs, Javascript and Typescript.</br><br>Fascinated by solving real world problems using coding.
+I'm a passionate Software Engineer and Backend Developer based in **Nairobi, Kenya**, with hands-on experience building scalable APIs and real-world applications using **Python (FastAPI, Flask)**, **Node.js**, and databases like **PostgreSQL** and **MySQL**.
+
+I've built and shipped production projects including **[Litmall](https://litmall.co.ke)** — a student e-commerce platform with Paystack payment integration — and **Nannylink**, a family-nanny matchmaking platform with Safaricom Daraja (M-Pesa) payments.
+
+I've interned at **Bunifu Technologies** where I contributed to API development, software testing, and UX/UI reviews. I also led a team as **Project Manager** for a healthcare management system covering patient scheduling and medicine inventory.
+
+Comfortable working across the full backend stack: **RESTful API design**, **database schema design & migrations**, **secure user authentication**, and **third-party payment integrations**.<br><br>
+
+🔭 I'm currently finishing my **BSc in Computer Science** at Egerton University (April 2026)<br>
+🌱 I'm currently deepening my skills in **FastAPI, PostgreSQL, and scalable system design**<br>
+💬 Ask me about **Python backends, REST APIs, or payment integrations (Paystack / M-Pesa)**<br>
+📫 Reach me at **egiteru5@gmail.com** | [LinkedIn](https://www.linkedin.com/in/edwin-giteru-4773a7306) | [GitHub](https://github.com/Edwin-Giteru)
 
 
 ## 🌐 Socials:
