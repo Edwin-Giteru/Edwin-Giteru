@@ -7,8 +7,8 @@ I've interned at **Bunifu Technologies** where I contributed to API development,
 
 Comfortable working across the full backend stack: **RESTful API design**, **database schema design & migrations**, **secure user authentication**, and **third-party payment integrations**.<br><br>
 
-🔭 I'm currently finishing my **BSc in Computer Science** at Egerton University (April 2026)<br>
-🌱 I'm currently deepening my skills in **FastAPI, PostgreSQL, and scalable system design**<br>
+🔭 I've currently completed my **BSc in Computer Science** at Egerton University<br>
+🌱 I'm currently deepening my skills in **FastAPI, PostgreSQL, Typescript and scalable system design**<br>
 💬 Ask me about **Python backends, REST APIs, or payment integrations (Paystack / M-Pesa)**<br>
 📫 Reach me at **egiteru5@gmail.com** | [LinkedIn](https://www.linkedin.com/in/edwin-giteru-4773a7306) | [GitHub](https://github.com/Edwin-Giteru)
 
