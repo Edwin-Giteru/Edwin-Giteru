@@ -66,32 +66,6 @@ Currently focused on building reliable APIs, scalable systems, and improving my 
 
 ---
 
-## 📈 GitHub Contributions
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Edwin-Giteru&theme=tokyo-night&hide_border=true" width="95%"/>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🛒 Litmall
-Student-focused e-commerce platform for buying and selling products.
-
-**Backend:** Next.js, PostgreSQL, Paystack API
-
-### 👨‍👩‍👧 NannyLink
-Platform connecting families with nannies through a structured matching system.
-
-**Backend:** FastAPI, relational databases, Safaricom Daraja API
-
-### 🏥 Healthcare Management System
-Healthcare system supporting patient-doctor appointment scheduling and medicine inventory management.
-
-**Backend:** Node.js, React
-
----
 
 ## 📫 Connect With Me
 
