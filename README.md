@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Edwin Giteru
+# Hi, I'm Edwin Giteru
 
 I'm a Software Engineer and Backend Developer based in Nairobi, Kenya.
 I build RESTful APIs and backend systems using Python, Node.js, and PostgreSQL.
@@ -55,12 +55,12 @@ Currently focused on building reliable APIs, scalable systems, and improving my 
 
 ## 📊 GitHub Stats
 
-<p align="center">
+<p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=Edwin-Giteru&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Edwin-Giteru&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edwin-Giteru&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
