@@ -1,32 +1,100 @@
-# 💫 About Me:
-I'm a passionate Software Engineer and Backend Developer based in **Nairobi, Kenya**, with hands-on experience building scalable APIs and real-world applications using **Python (FastAPI, Flask)**, **Node.js**, and databases like **PostgreSQL** and **MySQL**.
+# 👋 Hi, I'm Edwin Giteru
 
-I've built and shipped production projects including **[Litmall](https://litmall.co.ke)** — a student e-commerce platform with Paystack payment integration — and **Nannylink**, a family-nanny matchmaking platform with Safaricom Daraja (M-Pesa) payments.
-
-I've interned at **Bunifu Technologies** where I contributed to API development, software testing, and UX/UI reviews. I also led a team as **Project Manager** for a healthcare management system covering patient scheduling and medicine inventory.
-
-Comfortable working across the full backend stack: **RESTful API design**, **database schema design & migrations**, **secure user authentication**, and **third-party payment integrations**.<br><br>
-
-🔭 I've currently completed my **BSc in Computer Science** at Egerton University<br>
-🌱 I'm currently deepening my skills in **FastAPI, PostgreSQL, Typescript and scalable system design**<br>
-💬 Ask me about **Python backends, REST APIs, or payment integrations (Paystack / M-Pesa)**<br>
-📫 Reach me at **egiteru5@gmail.com** | [LinkedIn](https://www.linkedin.com/in/edwin-giteru-4773a7306) | [GitHub](https://github.com/Edwin-Giteru)
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_its.audun) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Its_Audun) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:egiteru5@gmail.com) 
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Edwin-Giteru&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Edwin-Giteru&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Edwin-Giteru&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I'm a Software Engineer and Backend Developer based in Nairobi, Kenya.
+I build RESTful APIs and backend systems using Python, Node.js, and PostgreSQL.
+I have experience working with payment integrations including Paystack and Safaricom Daraja.
+Currently focused on building reliable APIs, scalable systems, and improving my backend engineering skills.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Edwin-Giteru&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack
+
+### 💻 Backend Development
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+
+### 🌐 Languages & Web
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### 🗄️ Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)
+
+### 🧪 Testing & API Documentation
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+
+- RESTful API testing
+- API documentation
+- Endpoint testing
+- Debugging and validation
+
+### 💳 Payment Integrations
+- Paystack API
+- Safaricom Daraja API (M-Pesa)
+
+### 🔧 Tools & Practices
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+- REST API design
+- Database schema design
+- Authentication
+- Database migrations
+- Debugging
+- Deployment
+- Code optimization
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Edwin-Giteru&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Edwin-Giteru&theme=tokyonight&hide_border=true" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edwin-Giteru&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
+
+---
+
+## 📈 GitHub Contributions
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Edwin-Giteru&theme=tokyo-night&hide_border=true" width="95%"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🛒 Litmall
+Student-focused e-commerce platform for buying and selling products.
+
+**Backend:** Next.js, PostgreSQL, Paystack API
+
+### 👨‍👩‍👧 NannyLink
+Platform connecting families with nannies through a structured matching system.
+
+**Backend:** FastAPI, relational databases, Safaricom Daraja API
+
+### 🏥 Healthcare Management System
+Healthcare system supporting patient-doctor appointment scheduling and medicine inventory management.
+
+**Backend:** Node.js, React
+
+---
+
+## 📫 Connect With Me
+
+- 📧 Email: egiteru5@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/edwin-giteru-4773a7306
+- 💻 GitHub: github.com/Edwin-Giteru
