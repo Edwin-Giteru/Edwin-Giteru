@@ -7,9 +7,9 @@ Currently focused on building reliable APIs, scalable systems, and improving my 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### 💻 Backend Development
+### Backend Development
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -17,16 +17,16 @@ Currently focused on building reliable APIs, scalable systems, and improving my 
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
-### 🌐 Languages & Web
+### Languages & Web
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### 🗄️ Databases
+### Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)
 
-### 🧪 Testing & API Documentation
+###  Testing & API Documentation
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
@@ -35,7 +35,7 @@ Currently focused on building reliable APIs, scalable systems, and improving my 
 - Endpoint testing
 - Debugging and validation
 
-### 💳 Payment Integrations
+### Payment Integrations
 - Paystack API
 - Safaricom Daraja API (M-Pesa)
 
@@ -53,7 +53,7 @@ Currently focused on building reliable APIs, scalable systems, and improving my 
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=Edwin-Giteru&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
@@ -67,8 +67,8 @@ Currently focused on building reliable APIs, scalable systems, and improving my 
 ---
 
 
-## 📫 Connect With Me
+## Connect With Me
 
-- 📧 Email: egiteru5@gmail.com
-- 💼 LinkedIn: www.linkedin.com/in/edwin-giteru-4773a7306
-- 💻 GitHub: github.com/Edwin-Giteru
+- Email: egiteru5@gmail.com
+- LinkedIn: www.linkedin.com/in/edwin-giteru-4773a7306
+- GitHub: github.com/Edwin-Giteru
