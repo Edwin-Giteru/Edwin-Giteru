@@ -16,6 +16,8 @@ Currently focused on building reliable APIs, scalable systems, and improving my 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
 
 ### Languages & Web
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -26,7 +28,7 @@ Currently focused on building reliable APIs, scalable systems, and improving my 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)
 
-###  Testing & API Documentation
+### Testing & API Documentation
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
@@ -59,16 +61,3 @@ Currently focused on building reliable APIs, scalable systems, and improving my 
   <img src="https://github-readme-stats.vercel.app/api?username=Edwin-Giteru&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Edwin-Giteru&theme=tokyonight&hide_border=true" height="180"/>
 </p>
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edwin-Giteru&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-</p>
-
----
-
-
-## Connect With Me
-
-- Email: egiteru5@gmail.com
-- LinkedIn: www.linkedin.com/in/edwin-giteru-4773a7306
-- GitHub: github.com/Edwin-Giteru
