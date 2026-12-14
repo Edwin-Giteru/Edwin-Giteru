@@ -92,17 +92,6 @@ I mostly work on the backend. I also ship mobile and web features, and I set up 
 | **Delivery** | Dockerised services, dev → stage → prod pipelines, Conventional Commits with semantic-release |
 | **Integrations** | M-Pesa Daraja (STK Push and callbacks), Paystack, Slack and Google Workspace APIs |
 
----
-
-### 🚀 Featured projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**project-one**](https://github.com/Edwin-Giteru/project-one) | One line on what it does and why it matters | FastAPI · PostgreSQL · Docker |
-| [**project-two**](https://github.com/Edwin-Giteru/project-two) | e.g. M-Pesa STK Push payment service with webhook handling | Node.js · Express · Daraja |
-| [**project-three**](https://github.com/Edwin-Giteru/project-three) | … | … |
-
----
 
 ### 📊 GitHub stats
 
