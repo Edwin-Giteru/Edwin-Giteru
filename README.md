@@ -1,4 +1,4 @@
-## <h1>align="center">Edwin Giteru</h1>
+## <h1 align="center">Edwin Giteru</h1>
 <p align="center">
   <b>Backend & Full-Stack Software Engineer</b> · Nairobi, Kenya 🇰🇪<br/>
   APIs, cloud services and offline-first apps that stay reliable on slow networks and low-end phones.
