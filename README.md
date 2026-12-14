@@ -92,6 +92,7 @@ I mostly work on the backend. I also ship mobile and web features, and I set up 
 | **Delivery** | Dockerised services, dev → stage → prod pipelines, Conventional Commits with semantic-release |
 | **Integrations** | M-Pesa Daraja (STK Push and callbacks), Paystack, Slack and Google Workspace APIs |
 
+---
 
 ### 📊 GitHub stats
 
