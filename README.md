@@ -1,13 +1,4 @@
-# Hi, I'm Edwin Giteru
-
-I'm a Software Engineer and Backend Developer based in Nairobi, Kenya.
-I build RESTful APIs and backend systems using Python, Node.js, and PostgreSQL.
-I have experience working with payment integrations including Paystack and Safaricom Daraja.
-Currently focused on building reliable APIs, scalable systems, and improving my backend engineering skills.
-
----
-
-## Tech Stack<h1 align="center">Edwin Giteru</h1>
+## h1 align="center">Edwin Giteru</h1>
 <p align="center">
   <b>Backend & Full-Stack Software Engineer</b> · Nairobi, Kenya 🇰🇪<br/>
   APIs, cloud services and offline-first apps that stay reliable on slow networks and low-end phones.
