@@ -168,11 +168,4 @@ I mostly work on the backend. I also ship mobile and web features, and I set up 
 - Deployment
 - Code optimization
 
----
 
-## GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Edwin-Giteru&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Edwin-Giteru&theme=tokyonight&hide_border=true" height="180"/>
-</p>
